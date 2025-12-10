@@ -1,0 +1,8 @@
+﻿"Transaction Name","Pass","Fail"
+"addtocart_Transaction","105","0"
+"Buyitem_Transaction","105","0"
+"Login_Transaction","105","1"
+"Logout_Transaction","105","0"
+"signin","105","0"
+"vuser_end_Transaction","10","0"
+"vuser_init_Transaction","10","0"
